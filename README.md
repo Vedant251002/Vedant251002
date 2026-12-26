@@ -4,6 +4,8 @@ I build web applications and AI assistants that save businesses time and help th
 
 ## What I can build for you
 
+- **AI voice receptionists** that answer calls, book appointments and take messages, even when you are closed.
+- **Online stores** with an AI shopping assistant, secure checkout and a sales dashboard.
 - **WhatsApp and website assistants** that answer customer questions instantly from your own information, with your team able to step in at any time.
 - **Business dashboards** that show sales, expenses and customers on one screen, with a weekly summary in plain words.
 - **Internal tools** such as approval workflows, task trackers, incident reporting and document search for your staff.
@@ -14,6 +16,18 @@ I build web applications and AI assistants that save businesses time and help th
 Each one runs with demo data in a few minutes. Open a project to see screenshots, a short video and how it works.
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Vedant251002/ai-voice-front-desk"><img src="https://raw.githubusercontent.com/Vedant251002/ai-voice-front-desk/main/docs/screenshots/04-booking-confirmed.png" alt="AI voice front desk"></a>
+<br><b><a href="https://github.com/Vedant251002/ai-voice-front-desk">AI Voice Front Desk</a></b>
+<br>Callers talk to it like a receptionist. It answers questions, books, moves and cancels appointments, and texts a confirmation, day and night.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Vedant251002/ai-shopper-store"><img src="https://raw.githubusercontent.com/Vedant251002/ai-shopper-store/main/docs/screenshots/ai-shopper.png" alt="Online store with AI shopper"></a>
+<br><b><a href="https://github.com/Vedant251002/ai-shopper-store">Online Store with AI Shopper</a></b>
+<br>A complete shop where customers describe what they need and get the right products, with checkout, accounts and a sales dashboard for the owner.
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Vedant251002/whatsapp-shop-salon-assistant"><img src="https://raw.githubusercontent.com/Vedant251002/whatsapp-shop-salon-assistant/main/docs/screenshots/02-booking-on-whatsapp.png" alt="WhatsApp shop and salon assistant"></a>
