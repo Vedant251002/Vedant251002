@@ -18,14 +18,14 @@ Each one runs with demo data in a few minutes. Open a project to see screenshots
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Vedant251002/ai-voice-front-desk"><img src="https://raw.githubusercontent.com/Vedant251002/ai-voice-front-desk/main/docs/screenshots/04-booking-confirmed.png" alt="AI voice front desk"></a>
+<a href="https://github.com/Vedant251002/ai-voice-front-desk"><img src="https://raw.githubusercontent.com/Vedant251002/ai-voice-front-desk/main/docs/screenshots/02-restaurant-confirmed.png" alt="AI voice front desk"></a>
 <br><b><a href="https://github.com/Vedant251002/ai-voice-front-desk">AI Voice Front Desk</a></b>
-<br>Callers talk to it like a receptionist. It answers questions, books, moves and cancels appointments, and texts a confirmation, day and night.
+<br>A receptionist that callers talk to, for clinics, salons, restaurants, repair services and offices. It answers questions, books, moves and cancels appointments, and texts a confirmation, day and night.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Vedant251002/ai-shopper-store"><img src="https://raw.githubusercontent.com/Vedant251002/ai-shopper-store/main/docs/screenshots/ai-shopper.png" alt="Online store with AI shopper"></a>
 <br><b><a href="https://github.com/Vedant251002/ai-shopper-store">Online Store with AI Shopper</a></b>
-<br>A complete shop where customers describe what they need and get the right products, with checkout, accounts and a sales dashboard for the owner.
+<br>A complete store for any kind of products, from clothing and electronics to home goods. Customers describe what they need and get the right products, with checkout, accounts and a sales dashboard for the owner.
 </td>
 </tr>
 <tr>
